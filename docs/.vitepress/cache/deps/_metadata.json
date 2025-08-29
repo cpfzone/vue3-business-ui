@@ -1,0 +1,88 @@
+{
+  "hash": "40fe7338",
+  "configHash": "ae26d1c6",
+  "lockfileHash": "52b19476",
+  "browserHash": "9fc402ad",
+  "optimized": {
+    "vue": {
+      "src": "../../../../node_modules/vue/dist/vue.runtime.esm-bundler.js",
+      "file": "vue.js",
+      "fileHash": "bd3cf86c",
+      "needsInterop": false
+    },
+    "vitepress > @vue/devtools-api": {
+      "src": "../../../../node_modules/vitepress/node_modules/@vue/devtools-api/dist/index.js",
+      "file": "vitepress___@vue_devtools-api.js",
+      "fileHash": "4e0204f9",
+      "needsInterop": false
+    },
+    "vitepress > @vueuse/core": {
+      "src": "../../../../node_modules/vitepress/node_modules/@vueuse/core/index.mjs",
+      "file": "vitepress___@vueuse_core.js",
+      "fileHash": "1d6fe090",
+      "needsInterop": false
+    },
+    "element-plus": {
+      "src": "../../../../node_modules/element-plus/es/index.mjs",
+      "file": "element-plus.js",
+      "fileHash": "9f70b4ff",
+      "needsInterop": false
+    },
+    "@element-plus/icons-vue": {
+      "src": "../../../../node_modules/@element-plus/icons-vue/dist/index.js",
+      "file": "@element-plus_icons-vue.js",
+      "fileHash": "690e0e59",
+      "needsInterop": false
+    },
+    "vue3-signature": {
+      "src": "../../../../node_modules/vue3-signature/dist/vue3-signature.es.js",
+      "file": "vue3-signature.js",
+      "fileHash": "54afe9ff",
+      "needsInterop": false
+    },
+    "@vue-office/pdf/lib/v3": {
+      "src": "../../../../node_modules/@vue-office/pdf/lib/v3/index.js",
+      "file": "@vue-office_pdf_lib_v3.js",
+      "fileHash": "f7c763c8",
+      "needsInterop": true
+    },
+    "@vue-office/docx/lib/v3": {
+      "src": "../../../../node_modules/@vue-office/docx/lib/v3/index.js",
+      "file": "@vue-office_docx_lib_v3.js",
+      "fileHash": "06a4843e",
+      "needsInterop": true
+    },
+    "@vue-office/excel/lib/v3": {
+      "src": "../../../../node_modules/@vue-office/excel/lib/v3/index.js",
+      "file": "@vue-office_excel_lib_v3.js",
+      "fileHash": "6bfb7ac1",
+      "needsInterop": true
+    },
+    "@vue-office/pptx/lib/v3": {
+      "src": "../../../../node_modules/@vue-office/pptx/lib/v3/index.js",
+      "file": "@vue-office_pptx_lib_v3.js",
+      "fileHash": "3f4d062c",
+      "needsInterop": true
+    },
+    "@iconify/vue": {
+      "src": "../../../../node_modules/@iconify/vue/dist/iconify.mjs",
+      "file": "@iconify_vue.js",
+      "fileHash": "7f63fb2f",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-KTBVUU5N": {
+      "file": "chunk-KTBVUU5N.js"
+    },
+    "chunk-KABZ3LN7": {
+      "file": "chunk-KABZ3LN7.js"
+    },
+    "chunk-4R477BUQ": {
+      "file": "chunk-4R477BUQ.js"
+    },
+    "chunk-V4OQ3NZ2": {
+      "file": "chunk-V4OQ3NZ2.js"
+    }
+  }
+}
